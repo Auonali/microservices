@@ -22,35 +22,35 @@ jobs:
       # 🔹 API Gateway
       - name: Build API Gateway Image
         run: |
-          docker build -t ${{ secrets.DOCKER_USERNAME }}/api-gateway:latest ./api-gateway
+          docker build -t ${{ secrets.DOCKER_USERNAME }}/microservices:api-gateway ./api-gateway
 
       - name: Push API Gateway Image
         run: |
-          docker push ${{ secrets.DOCKER_USERNAME }}/api-gateway:latest
+          docker push ${{ secrets.DOCKER_USERNAME }}/microservices:api-gateway
 
       # 🔹 User Service
       - name: Build User Service Image
         run: |
-          docker build -t ${{ secrets.DOCKER_USERNAME }}/user-service:latest ./user-service
+          docker build -t ${{ secrets.DOCKER_USERNAME }}/microservices:user-service ./user-service
 
       - name: Push User Service Image
         run: |
-          docker push ${{ secrets.DOCKER_USERNAME }}/user-service:latest
+          docker push ${{ secrets.DOCKER_USERNAME }}/microservices:user-service
 
       # 🔹 Product Service
       - name: Build Product Service Image
         run: |
-          docker build -t ${{ secrets.DOCKER_USERNAME }}/product-service:latest ./product-service
+          docker build -t ${{ secrets.DOCKER_USERNAME }}/microservices:product-service ./product-service
 
       - name: Push Product Service Image
         run: |
-          docker push ${{ secrets.DOCKER_USERNAME }}/product-service:latest
+          docker push ${{ secrets.DOCKER_USERNAME }}/microservices:product-service
 
       # 🔹 Frontend
       - name: Build Frontend Image
         run: |
-          docker build -t ${{ secrets.DOCKER_USERNAME }}/frontend:latest ./frontend
+          docker build -t ${{ secrets.DOCKER_USERNAME }}/microservices:frontend ./frontend
 
       - name: Push Frontend Image
         run: |
-          docker push ${{ secrets.DOCKER_USERNAME }}/frontend:latest
+          docker push ${{ secrets.DOCKER_USERNAME }}/microservices:frontend
